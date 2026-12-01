@@ -17,12 +17,14 @@ export default function Home() {
       <Navbar />
       <main id="main">
         <Hero />
-        <ProjectsSection />
-        <AboutSection />
-        <CapabilitiesBento />
-        <PrinciplesGrid />
-        <FeaturedTool />
-        <ContactSection />
+        <div className="lightZone">
+          <ProjectsSection />
+          <AboutSection />
+          <CapabilitiesBento />
+          <PrinciplesGrid />
+          <FeaturedTool />
+          <ContactSection />
+        </div>
       </main>
       <Footer />
       <Reveal />

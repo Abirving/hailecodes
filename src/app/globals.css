@@ -156,6 +156,36 @@ p {
   background: var(--band);
   border-block: 1px solid var(--hair);
 }
+.lightZone {
+  color-scheme: light;
+  --page: #f4f7f9;
+  --band: #e8eef3;
+  --card: #ffffff;
+  --line: #d7e0e8;
+  --hair: #e4ebf1;
+  --ink: #0c1622;
+  --soft: #45535f;
+  --quiet: #6b7a87;
+  --accent: #059669;
+  --link: #047857;
+  --tint: #e6f6ef;
+  --btn: #059669;
+  --buttonText: #ffffff;
+  background: var(--page);
+  color: var(--ink);
+}
+.lightZone .projectCard,
+.lightZone .cap,
+.lightZone .idCard,
+.lightZone form,
+.lightZone .dialogBody {
+  box-shadow:
+    0 1px 2px rgba(12, 22, 34, 0.04),
+    0 12px 32px rgba(12, 22, 34, 0.07);
+}
+.lightZone .primary:hover {
+  color: #ffffff;
+}
 .row,
 .actions,
 .buttons,
