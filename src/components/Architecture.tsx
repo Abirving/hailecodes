@@ -18,7 +18,7 @@ function Diagram() {
     >
       <defs>
         <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
-          <circle cx="1" cy="1" r=".8" fill="#498b78" opacity=".55" />
+          <circle cx="1" cy="1" r=".8" fill="#0e7490" opacity=".2" />
         </pattern>
         <linearGradient
           id="tileTop"
@@ -26,53 +26,53 @@ function Diagram() {
           y2="1"
           gradientUnits="objectBoundingBox"
         >
-          <stop stopColor="#16493d" />
-          <stop offset="1" stopColor="#0c2926" />
+          <stop stopColor="#bbf7d0" />
+          <stop offset="1" stopColor="#86efac" />
         </linearGradient>
         <linearGradient id="tileMid">
-          <stop stopColor="#12523f" />
-          <stop offset="1" stopColor="#082a25" />
+          <stop stopColor="#a5f3fc" />
+          <stop offset="1" stopColor="#67e8f9" />
         </linearGradient>
         <linearGradient id="tileLow">
-          <stop stopColor="#134637" />
-          <stop offset="1" stopColor="#09261f" />
+          <stop stopColor="#99f6e4" />
+          <stop offset="1" stopColor="#5eead4" />
         </linearGradient>
         <radialGradient id="halo">
-          <stop stopColor="#187958" stopOpacity=".5" />
-          <stop offset="1" stopColor="#123d34" stopOpacity="0" />
+          <stop stopColor="#22d3ee" stopOpacity=".3" />
+          <stop offset="1" stopColor="#0ea5e9" stopOpacity="0" />
         </radialGradient>
       </defs>
       <rect width="480" height="246" fill="url(#dots)" />
       <ellipse cx="235" cy="136" rx="170" ry="110" fill="url(#halo)" />
-      <g fill="none" stroke="#2c6c54" strokeWidth="1.2">
+      <g fill="none" stroke="#94a3b8" strokeWidth="1.2">
         <path d="m185 147-54 26H71l-21 11H19m160-31-26 13H83l-29 14H37m238-23 39 20h65l19 10h24m-157-25 43 22h47l20 10h44M140 100l-33-16H61l-23-12H16m292 13 39-20h47l30-15h28" />
       </g>
-      <g stroke="#49c196" strokeDasharray="2 4" opacity=".8">
+      <g stroke="#0ea5e9" strokeDasharray="2 4" opacity=".8">
         <path d="M141 100v70m198-70v70M240 45v45m0 66v47" />
       </g>
       {levels.map(({ y, fill }, i) => (
         <g key={y} transform={`translate(240 ${y})`}>
           <path
             d="m-96 40 96 46 96-46v7l-96 46-96-46z"
-            fill="#09241e"
-            stroke="#479b7e"
+            fill="#e2e8f0"
+            stroke="#94a3b8"
           />
           <path
             d="m0-6 96 46-96 46-96-46z"
             fill={fill}
-            stroke={i === 2 ? "#80f4c3" : "#459578"}
+            stroke={i === 2 ? "#059669" : "#0f766e"}
             strokeWidth="1.5"
           />
           <path
             d="m0 2 79 38-79 38-79-38z"
             fill="none"
-            stroke="#419476"
+            stroke="#94a3b8"
             strokeDasharray="2 3"
           />
           {i === 2 && (
             <g
               transform="matrix(1 .47 -.98 .49 2 10)"
-              stroke="#91ffd3"
+              stroke="#d97706"
               fill="none"
               strokeWidth="4"
             >
@@ -82,10 +82,10 @@ function Diagram() {
           )}
         </g>
       ))}
-      <g stroke="#69b99a" fill="none" strokeWidth="1">
+      <g stroke="#94a3b8" fill="none" strokeWidth="1">
         <path d="M299 85l35-19h34M323 137l29 14h32M171 171l-27 16H99" />
       </g>
-      <g fill="#bdebd6" fontFamily="monospace" fontSize="12">
+      <g fill="#0f766e" fontFamily="monospace" fontSize="12">
         <text x="374" y="70">
           WEB
         </text>
